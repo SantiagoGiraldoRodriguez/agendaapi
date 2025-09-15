@@ -3,7 +3,7 @@ const express = require('express');
 const cors = require('cors');
 const app = express();
 app.use(cors());
-
+//hola mundo
 const personas = [
   { id: 1, identificacion: '123456', nombres: 'Writer Samuel', telefono: '3111234567', correo: 'writer@mail.com', fechaNacimiento: '1990-05-10', sexo: 'F' },
   { id: 2, identificacion: '654321', nombres: 'Lucho argentino', telefono: '3109876543', correo: 'luchet@.com', fechaNacimiento: '1985-08-20', sexo: 'M' },
